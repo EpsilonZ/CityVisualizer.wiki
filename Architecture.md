@@ -50,7 +50,7 @@ __2. RouteSmoother.__ When doing requests to a route generator (for example OSRM
 For example, look at this image:
 
   
- ![Allt text](media/routePoints.png)
+ ![Allt text](/media/routePoints.png)
 
 On this image we see a real returned GPS route that OSRM provided us with an origin and an ending. We can immediatily can see that if we want to visualize something with this we'll have to enrich the data that we received. What we'll do is create intermediate points to create a smooth path:
 
