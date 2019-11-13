@@ -1,0 +1,1 @@
+Welcome to the creation of a new city page
